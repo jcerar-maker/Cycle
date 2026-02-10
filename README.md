@@ -47,7 +47,7 @@ The following concepts were applied:
 - **Gson / org.json**  
 ---
 
-## ▶️ Running the Application
+## Running the Application
 
 ### IntelliJ (recommended)
 Gradle → application → run
