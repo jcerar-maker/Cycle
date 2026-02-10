@@ -63,5 +63,3 @@ Gradle → application → run
 ```bash
 ./gradlew run
 
-
-Autor: Josep Fermi Cera
