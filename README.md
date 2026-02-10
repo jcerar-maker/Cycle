@@ -1,61 +1,55 @@
 # 🚲 UOCycle
 
-Sistema de gestión de bicicletas diseñado para administrar estaciones distribuidas por la ciudad de Barcelona, permitiendo a los usuarios reservar bicicletas, realizar trayectos y consultar su historial de viajes.
+A bicycle management system designed to handle stations distributed across the city of Barcelona, allowing users to reserve bikes, complete trips, and review their travel history.
 
-Este proyecto ha sido desarrollado en **Java** aplicando principios sólidos de **Programación Orientada a Objetos (OOP)** y buenas prácticas de diseño de software.
+This project has been developed in **Java**, applying solid **Object-Oriented Programming (OOP)** principles and software design best practices.
 
+---
 
-## Características
+## Features
 
-- Gestión de estaciones y bicicletas
-- Soporte para bicicletas mecánicas y eléctricas
-- Reserva de bicicletas desde una estación
-- Finalización del viaje en una estación distinta
-- Historial de viajes por usuario
-- Validaciones de negocio
-- Manejo de errores mediante excepciones personalizadas
-- Datos cargados desde archivos externos
-- Interfaz gráfica con JavaFX
+- Station and bicycle management  
+- Support for both mechanical and electric bicycles  
+- Bike reservation from a selected station  
+- Ability to end a trip at a different station  
+- User trip history tracking  
+- Business rule validations  
+- Error handling through custom exceptions  
+- Data loaded from external files  
+- Graphical interface built with JavaFX  
 
+---
 
-## Arquitectura y diseño
+## Architecture and Design
 
-El sistema ha sido modelado previamente mediante un **diagrama de clases UML**, priorizando:
+The system was modeled beforehand using a **UML class diagram**, prioritizing:
 
-- Alta cohesión  
-- Bajo acoplamiento  
-- Separación de responsabilidades  
-- Modelo de dominio claro  
+- High cohesion  
+- Low coupling  
+- Separation of responsibilities  
+- A clear domain model  
 
-Se han utilizado:
+The following concepts were applied:
 
-- Herencia y polimorfismo  
+- Inheritance and polymorphism  
 - Interfaces  
-- Enumeraciones  
-- Sobreescritura de métodos  
-- API moderna de fechas (`LocalDateTime`)
+- Enumerations  
+- Method overriding  
+- Modern Date/Time API (`LocalDateTime`)  
 
+---
 
-## Stack tecnológico
+## Tech Stack
 
-- **Java 21**
-- **JavaFX**
-- **Gradle**
-- **Gson / org.json**
+- **Java 21**  
+- **JavaFX**  
+- **Gradle**  
+- **Gson / org.json**  
+---
 
-## 📂 Estructura del proyecto
-src
-├── main
-│ ├── java
-│ └── resources
-│ ├── data
-│ └── images
-└── test
+## ▶️ Running the Application
 
-
-## ▶️ Ejecución
-
-### IntelliJ (recomendado)
+### IntelliJ (recommended)
 Gradle → application → run
 
 
